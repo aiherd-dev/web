@@ -1,86 +1,11 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
-    />
-    <meta name="referrer" content="no-referrer" />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self'; connect-src https:; frame-src https://*.aih.dev; base-uri 'none'; form-action 'none'"
-    />
-    <title>AIHerd · Exposed service</title>
-    <script type="module" crossorigin src="/expose/assets/index-Cj2OXyYt.js"></script>
-    <link rel="stylesheet" crossorigin href="/expose/assets/index-CgfcFuh_.css">
+    <meta charset="utf-8">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; base-uri 'none'">
+    <title>Opening AIHerd viewer</title>
+    <script src="./moved.js"></script>
   </head>
-  <body>
-    <form id="bar" aria-label="Service navigation" hidden>
-      <button id="back" type="button" aria-label="Back" title="Back" disabled>
-        <svg viewBox="0 0 24 24"><path d="m11 5-7 7 7 7M4 12h16" /></svg>
-      </button>
-      <button
-        id="forward"
-        type="button"
-        aria-label="Forward"
-        title="Forward"
-        disabled
-      >
-        <svg viewBox="0 0 24 24"><path d="m13 5 7 7-7 7M4 12h16" /></svg>
-      </button>
-      <button id="reload" type="button" aria-label="Reload" title="Reload">
-        <svg viewBox="0 0 24 24">
-          <path d="M20 10a8.2 8.2 0 1 0-1 7M20 4v6h-6" />
-        </svg>
-      </button>
-      <input
-        id="address"
-        type="text"
-        inputmode="url"
-        aria-label="Service address"
-        autocomplete="off"
-        spellcheck="false"
-        autocapitalize="off"
-      />
-      <button aria-label="Go" title="Go">Go</button>
-    </form>
-    <main>
-      <section>
-        <strong>AIHerd</strong>
-        <h1>Open an exposed service</h1>
-        <p id="status" role="status">
-          Paste a private link from <code>aih expose create</code>. Only open
-          services you trust. The link allows changes to the app’s data.
-        </p>
-        <form id="open">
-          <input
-            type="password"
-            placeholder="Private link"
-            aria-label="Private link"
-            id="link"
-            required
-            autocomplete="off"
-          />
-          <button>Open</button>
-        </form>
-      </section>
-    </main>
-    <template>
-      <iframe
-        hidden
-        id="bridge"
-        title="Connection"
-        sandbox="allow-scripts allow-same-origin"
-        referrerpolicy="no-referrer"
-      ></iframe>
-      <iframe
-        hidden
-        id="view"
-        title="Exposed service"
-        sandbox="allow-scripts allow-same-origin allow-forms"
-        referrerpolicy="no-referrer"
-      ></iframe>
-    </template>
-  </body>
+  <body>Enable JavaScript to open this link in the AIHerd viewer.</body>
 </html>
