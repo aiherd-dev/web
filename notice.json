@@ -1,5 +1,5 @@
 {
-  "notice": "{\"android\":2753,\"ios\":2753,\"latest\":\"7.0.0\",\"text\":\"\",\"url\":\"https://aiherd.dev\"}",
-  "seq": 115,
-  "sig": "101ad217c5591f4bfad281bb68790c4c90a2bfb7b62e65af11bf2b38f9ce618f0d6bf84a30ec02cbd6de1a8fc94645bf00210f8be6b5819fde343da3c7443708"
+  "notice": "{\"android\":2753,\"ios\":2753,\"latest\":\"7.0.1\",\"text\":\"\",\"url\":\"https://aiherd.dev\"}",
+  "seq": 116,
+  "sig": "9d1bfc51e757ca018bcd5502b41f263340e825fedb16d0572dfc8c005c7262a0b1b8bcc64af062f9b3ed4f8a55981e5e26a47ae1beb24aa6c48e8b4f2c61ea0e"
 }
